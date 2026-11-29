@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘 뭐 먹지?</title>
+
+    <!-- CSS 파일 연결 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 1. 상단 메뉴 -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">🍊 오늘 뭐 먹지?</a>
+
+            <ul class="nav-menu">
+                <li><a href="#home">홈</a></li>
+                <li><a href="#random">랜덤 추천</a></li>
+                <li><a href="#nearby">주변 맛집</a></li>
+                <li><a href="#favorites">찜한 식당</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- 2. 메인 화면 -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <span class="hero-tag">TODAY'S MENU 🍽️</span>
+
+                <h1>오늘 뭐 먹지?</h1>
+
+                <p>
+                    오늘의 맛있는 한 끼,<br>
+                    고민하지 말고 추천받아 보세요!
+                </p>
+
+                <a href="#random" class="main-btn">
+                    랜덤 추천받기 →
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                    alt="맛있는 음식"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- 3. 랜덤 식당 추천 -->
+        <section id="random" class="section">
+
+            <div class="section-title">
+                <span>WHAT SHOULD I EAT?</span>
+                <h2>오늘의 랜덤 추천 🎲</h2>
+                <p>음식 종류와 예산을 선택하면 식당을 추천해 드려요.</p>
+            </div>
+
+            <div class="filter-box">
+
+                <div class="filter-group">
+                    <label for="foodType">음식 종류</label>
+
+                    <select id="foodType">
+                        <option value="전체">전체</option>
+                        <option value="한식">한식</option>
+                        <option value="중식">중식</option>
+                        <option value="일식">일식</option>
+                        <option value="양식">양식</option>
+                        <option value="기타">분식</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="budget">예산</label>
+
+                    <select id="budget">
+                        <option value="전체">전체</option>
+                        <option value="10000">10,000원 이하</option>
+                        <option value="15000">10,000~15,000원</option>
+                        <option value="20000">15,000~20,000원</option>
+                        <option value="20001">20,000원 이상</option>
+                    </select>
+                </div>
+
+                <button id="recommendBtn" class="main-btn">
+                    🎲 식당 추천받기
+                </button>
+
+            </div>
+
+            <!-- 추천 결과 -->
+            <div id="recommendResult" class="result-area">
+                <p class="empty-message">
+                    🍽️ 조건을 선택하고 추천받기를 눌러보세요!
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- 4. 주변 맛집 -->
+        <section id="nearby" class="section nearby-section">
+
+            <div class="section-title">
+                <span>NEAR YOUR SCHOOL</span>
+                <h2>우리 학교 주변 맛집 📍</h2>
+                <p>학교 주변에서 즐길 수 있는 맛집을 모아봤어요.</p>
+            </div>
+
+            <div id="restaurantList" class="restaurant-grid">
+                <!-- JavaScript에서 식당 카드 생성 -->
+            </div>
+
+        </section>
+
+
+        <!-- 5. 찜한 식당 -->
+        <section id="favorites" class="section">
+
+            <div class="section-title">
+                <span>MY FAVORITES</span>
+                <h2>내가 찜한 식당 ❤️</h2>
+                <p>마음에 드는 식당을 저장하고 다시 확인해 보세요.</p>
+            </div>
+
+            <div id="favoriteList" class="restaurant-grid">
+                <!-- JavaScript에서 찜한 식당 생성 -->
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- 6. 하단 -->
+    <footer>
+        <p>© 2026 오늘 뭐 먹지? All Rights Reserved.</p>
+        <p>오늘도 맛있는 하루 보내세요! 🍊</p>
+    </footer>
+
+
+    <!-- JavaScript 파일 연결 -->
+    <script src="script.js"></script>
+
+</body>
+</html>

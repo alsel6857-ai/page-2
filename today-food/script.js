@@ -1,0 +1,462 @@
+
+/* =================================
+   1. 식당 데이터
+================================= */
+
+// ★ 학교 주변 식당을 추가하거나 수정하는 부분
+// price는 대표 메뉴의 가격을 의미합니다.
+// location: 실제 식당 위치를 확인한 후 수정
+// priceMin: 최소 가격
+// priceMax: 최대 가격
+
+const restaurants = [
+
+    // ====중식====
+    {
+        id: 1,
+        name: "북경반점",
+        type: "중식",
+        menu: "짜장면",
+        price: 7000,
+        location: "학교 정문 도보 3분",
+        image: "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=600"
+    },
+
+    {
+        id: 2,
+        name: "마라탕 전문점",
+        type: "중식",
+        menu: "마라탕",
+        price: 12000,
+        location: "학교 후문 도보 5분",
+        image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600"
+    },
+
+// ====일식====
+
+    {
+        id: 3,
+        name: "일식 돈카츠",
+        type: "일식",
+        menu: "등심 돈카츠",
+        price: 11000,
+        location: "학교 정문 도보 4분",
+        image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600"
+    },
+    
+    {
+        id: 4,
+        name: "초밥 전문점",
+        type: "일식",
+        menu: "모둠 초밥",
+        price: 18000,
+        location: "학교 정문 도보 8분",
+        image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600"
+    },
+    //====양식====
+    {
+        id: 5,
+        name: "수제버거 가게",
+        type: "양식",
+        menu: "치즈버거 세트",
+        price: 13000,
+        location: "학교 후문 도보 6분",
+        image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+    },
+
+    {
+        id: 6,
+        name: "파앤피 파스타",
+        type: "양식",
+        menu: "파스타",
+        price: 15000,
+        location: "학교 후문 도보 6분",
+        image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
+    },
+//====분식====
+    {
+        id: 7,
+        name: "떡볶이 맛집",
+        type: "기타",
+        menu: "떡볶이 세트",
+        price: 8000,
+        location: "학교 근처 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+    {
+        id: 8,
+        name: "삼겹살 식당",
+        type: "한식",
+        menu: "삼겹살 1인분",
+        price: 16000,
+        location: "학교 근처 도보 5분",
+        image: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600"
+    },
+
+    {
+        id: 9,
+        name: "중화 볶음밥",
+        type: "중식",
+        menu: "새우 볶음밥",
+        price: 9500,
+        location: "학교 후문 도보 3분",
+        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+    }
+
+];
+
+
+// =================================
+// 2. HTML 요소 가져오기
+// =================================
+
+const foodType = document.getElementById("foodType");
+const budget = document.getElementById("budget");
+
+const recommendBtn = document.getElementById("recommendBtn");
+
+const recommendResult = document.getElementById("recommendResult");
+
+const restaurantList = document.getElementById("restaurantList");
+
+const favoriteList = document.getElementById("favoriteList");
+
+
+// =================================
+// 3. 찜 목록 불러오기
+// =================================
+
+let favorites = [];
+
+try {
+    const savedFavorites = JSON.parse(
+        localStorage.getItem("myFavorites")
+    );
+
+    if (Array.isArray(savedFavorites)) {
+        favorites = savedFavorites.filter(id =>
+            restaurants.some(restaurant => restaurant.id === id)
+        );
+    }
+
+} catch (error) {
+    console.error("찜 목록을 불러오지 못했습니다.", error);
+}
+
+
+// =================================
+// 4. 가격 표시
+// =================================
+
+function formatPrice(price) {
+    return price.toLocaleString("ko-KR") + "원";
+}
+
+
+// =================================
+// 5. 예산 조건 확인
+// =================================
+
+function checkBudget(price, selectedBudget) {
+
+    if (selectedBudget === "전체") {
+        return true;
+    }
+
+    if (selectedBudget === "10000") {
+        return price <= 10000;
+    }
+
+    if (selectedBudget === "15000") {
+        return price > 10000 && price <= 15000;
+    }
+
+    if (selectedBudget === "20000") {
+        return price > 15000 && price <= 20000;
+    }
+
+    if (selectedBudget === "20001") {
+        return price > 20000;
+    }
+
+    return true;
+}
+
+
+// =================================
+// 6. 식당 찜하기
+// =================================
+
+function toggleFavorite(id) {
+
+    if (favorites.includes(id)) {
+
+        favorites = favorites.filter(
+            favoriteId => favoriteId !== id
+        );
+
+    } else {
+
+        favorites.push(id);
+
+    }
+
+    // localStorage에 저장
+    localStorage.setItem(
+        "myFavorites",
+        JSON.stringify(favorites)
+    );
+
+    // 화면 새로고침
+    renderRestaurants();
+    renderFavorites();
+    updateRecommendHeart();
+}
+
+
+// =================================
+// 7. 식당 카드 생성
+// =================================
+
+function createRestaurantCard(restaurant) {
+
+    const isFavorite = favorites.includes(restaurant.id);
+
+    return `
+        <article class="restaurant-card">
+
+            <button
+                class="heart-btn ${isFavorite ? "active" : ""}"
+                onclick="toggleFavorite(${restaurant.id})"
+                aria-label="${isFavorite ? "찜 취소" : "찜하기"}"
+                aria-pressed="${isFavorite}"
+            >
+                ${isFavorite ? "♥" : "♡"}
+            </button>
+
+            <img
+                src="${restaurant.image}"
+                alt="${restaurant.name}"
+                loading="lazy"
+            >
+
+            <div class="card-content">
+
+                <span class="food-tag">
+                    ${restaurant.type}
+                </span>
+
+                <h3>${restaurant.name}</h3>
+
+                <p>🍽️ 대표 메뉴 : ${restaurant.menu}</p>
+
+                <p>💰 가격 : ${formatPrice(restaurant.price)}</p>
+
+                <p>📍 위치 : ${restaurant.location}</p>
+
+            </div>
+
+        </article>
+    `;
+}
+
+
+// =================================
+// 8. 주변 맛집 출력
+// =================================
+
+function renderRestaurants() {
+
+    restaurantList.innerHTML = restaurants
+        .map(restaurant => createRestaurantCard(restaurant))
+        .join("");
+
+}
+
+
+// =================================
+// 9. 찜한 식당 출력
+// =================================
+
+function renderFavorites() {
+
+    const favoriteRestaurants = restaurants.filter(
+        restaurant => favorites.includes(restaurant.id)
+    );
+
+    if (favoriteRestaurants.length === 0) {
+
+        favoriteList.innerHTML = `
+            <p class="empty-message">
+                ❤️ 아직 찜한 식당이 없어요.
+            </p>
+        `;
+
+        return;
+    }
+
+    favoriteList.innerHTML = favoriteRestaurants
+        .map(restaurant => createRestaurantCard(restaurant))
+        .join("");
+
+}
+
+
+// =================================
+// 10. 랜덤 식당 추천
+// =================================
+
+let currentRecommendation = null;
+
+function recommendRestaurant() {
+
+    const selectedType = foodType.value;
+    const selectedBudget = budget.value;
+
+    // 음식 종류와 예산에 맞는 식당 필터링
+    const filteredRestaurants = restaurants.filter(restaurant => {
+
+        const typeMatch =
+            selectedType === "전체" ||
+            restaurant.type === selectedType;
+
+        const budgetMatch =
+            checkBudget(restaurant.price, selectedBudget);
+
+        return typeMatch && budgetMatch;
+
+    });
+
+
+    // 조건에 맞는 식당이 없는 경우
+    if (filteredRestaurants.length === 0) {
+
+        currentRecommendation = null;
+
+        recommendResult.innerHTML = `
+            <div class="no-result">
+                <h3>😢 조건에 맞는 식당이 없어요.</h3>
+                <p>음식 종류나 예산을 변경해 보세요!</p>
+            </div>
+        `;
+
+        return;
+    }
+
+
+    // 랜덤으로 식당 선택
+    const randomIndex = Math.floor(
+        Math.random() * filteredRestaurants.length
+    );
+
+    currentRecommendation = filteredRestaurants[randomIndex];
+
+
+    // 추천 결과 출력
+    renderRecommendation();
+
+}
+
+
+// =================================
+// 11. 추천 결과 화면
+// =================================
+
+function renderRecommendation() {
+
+    if (!currentRecommendation) return;
+
+    const restaurant = currentRecommendation;
+
+    const isFavorite = favorites.includes(restaurant.id);
+
+    recommendResult.innerHTML = `
+
+        <article class="recommend-card">
+
+            <button
+                class="heart-btn ${isFavorite ? "active" : ""}"
+                id="recommendHeart"
+                onclick="toggleFavorite(${restaurant.id})"
+                aria-label="${isFavorite ? "찜 취소" : "찜하기"}"
+                aria-pressed="${isFavorite}"
+            >
+                ${isFavorite ? "♥" : "♡"}
+            </button>
+
+            <img
+                src="${restaurant.image}"
+                alt="${restaurant.name}"
+            >
+
+            <div class="recommend-info">
+
+                <span class="food-tag">
+                    ${restaurant.type}
+                </span>
+
+                <h3>${restaurant.name}</h3>
+
+                <p>🍽️ 대표 메뉴 : ${restaurant.menu}</p>
+
+                <p>💰 가격 : ${formatPrice(restaurant.price)}</p>
+
+                <p>📍 위치 : ${restaurant.location}</p>
+
+                <div class="recommend-actions">
+
+                    <button
+                        class="main-btn"
+                        onclick="recommendRestaurant()"
+                    >
+                        다시 추천받기
+                    </button>
+
+                    <button
+                        class="secondary-btn"
+                        onclick="toggleFavorite(${restaurant.id})"
+                    >
+                        ${isFavorite ? "찜 취소하기" : "❤️ 찜하기"}
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    `;
+
+}
+
+
+// =================================
+// 12. 추천 결과 하트 업데이트
+// =================================
+
+function updateRecommendHeart() {
+
+    if (currentRecommendation) {
+        renderRecommendation();
+    }
+
+}
+
+
+// =================================
+// 13. 버튼 이벤트 연결
+// =================================
+
+recommendBtn.addEventListener(
+    "click",
+    recommendRestaurant
+);
+
+
+// =================================
+// 14. 홈페이지 처음 실행
+// =================================
+
+renderRestaurants();
+renderFavorites();
