@@ -34,7 +34,7 @@ const restaurants = [
         id: 3,
         name: "보배반점",
         type: "중식",
-        menu: "보배 반점",
+        menu: "보배 짬뽕",
         price: 10000,
         location: "학교 정문 도보 2분",
         image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600"
