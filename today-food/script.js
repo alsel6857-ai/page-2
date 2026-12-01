@@ -101,9 +101,10 @@ const restaurants = [
         price: 14000,
         location: "학교 정문 도보 5분",
         image: "https://postimg.cc/vgPzPK1d"
-    }
+    },
 
 //====한식====
+
     {
         id: 10,
         name: "부대 대통령 똑배기",
