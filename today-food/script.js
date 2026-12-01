@@ -46,11 +46,11 @@ const restaurants = [
     
     {
         id: 4,
-        name: "초밥 전문점",
+        name: "면식당",
         type: "일식",
-        menu: "모둠 초밥",
-        price: 18000,
-        location: "학교 정문 도보 8분",
+        menu: "돈카츠",
+        price: 9500,
+        location: "학교 쪽문 도보 1분",
         image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600"
     },
     //====양식====
