@@ -16,8 +16,13 @@ const restaurants = [
         type: "중식",
         menu: "짜장면",
         price: 7000,
+<<<<<<< HEAD
         location: "학교 정문 도보 3분",
         image: "https://postimg.cc/18HyY0KJ"
+=======
+        location: "학교 정문 도보 2분",
+        image: "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=600"
+>>>>>>> edcad89822ea203d53b53100686e596dcd0f4845
     },
 
     {
@@ -26,8 +31,13 @@ const restaurants = [
         type: "중식",
         menu: "마라탕",
         price: 9000,
+<<<<<<< HEAD
         location: "학교 후문 도보 5분",
         image: "https://postimg.cc/s14y29kX"
+=======
+        location: "학교 정문 도보 2분",
+        image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600"
+>>>>>>> edcad89822ea203d53b53100686e596dcd0f4845
     },
 
     {
@@ -36,7 +46,7 @@ const restaurants = [
         type: "중식",
         menu: "짜장면",
         price: 7500,
-        location: "학교 정문 도보 4분",
+        location: "학교 정문 도보 2분",
         image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600"
     },
 
@@ -48,8 +58,13 @@ const restaurants = [
         type: "일식",
         menu: "돈카츠",
         price: 9500,
+<<<<<<< HEAD
         location: "학교 쪽문 도보 1분",
         image: "https://postimg.cc/YGfchMy8"
+=======
+        location: "학교 정문 도보 2분",
+        image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600"
+>>>>>>> edcad89822ea203d53b53100686e596dcd0f4845
     },
 
     {
@@ -58,7 +73,7 @@ const restaurants = [
         type: "양식",
         menu: "돈카츠",
         price: 11500,
-        location: "학교 정문 도보 6분",
+        location: "학교 정문 도보 1분",
         image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
     },
 
@@ -68,9 +83,10 @@ const restaurants = [
         type: "일식",
         menu: "왕돈카츠",
         price: 10900,
-        location: "학교 정문 도보 6분",
+        location: "학교 정문 도보 1분",
         image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
     },
+
 //====분식====
     {
         id: 7,
@@ -78,18 +94,28 @@ const restaurants = [
         type: "분식",
         menu: "떡볶이",
         price: 6000,
+<<<<<<< HEAD
         location: "학교 근처 도보 2분",
         image: "https://postimg.cc/zVfmGmSZ"
+=======
+        location: "학교 정문 도보 1분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+>>>>>>> edcad89822ea203d53b53100686e596dcd0f4845
     },
 
     {
         id: 8,
         name: "김밥천국",
         type: "한식",
-        menu: "김밥",
+        menu: "떡볶이",
         price: 6000,
+<<<<<<< HEAD
         location: "학교 근처 도보 5분",
         image: "https://postimg.cc/V5DTTGyh"
+=======
+        location: "학교 정문 도보 3분",
+        image: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600"
+>>>>>>> edcad89822ea203d53b53100686e596dcd0f4845
     },
 
     {
@@ -98,8 +124,13 @@ const restaurants = [
         type: "분식",
         menu: "떡볶이",
         price: 14000,
+<<<<<<< HEAD
         location: "학교 근처 도보 3분",
         image: "https://postimg.cc/vgPzPK1d"
+=======
+        location: "학교 정문 도보 5분",
+        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+>>>>>>> edcad89822ea203d53b53100686e596dcd0f4845
     }
 
 //====한식====
@@ -109,8 +140,13 @@ const restaurants = [
         type: "한식",
         menu: "부대찌개",
         price: 7000,
+<<<<<<< HEAD
         location: "학교 근처 도보 2분",
         image: "https://postimg.cc/RNWPYvQ8"
+=======
+        location: "학교 정문 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+>>>>>>> edcad89822ea203d53b53100686e596dcd0f4845
     },
 
     {
@@ -119,17 +155,48 @@ const restaurants = [
         type: "한식",
         menu: "부대찌개 1인",
         price: 8000,
-        location: "학교 근처 도보 2분",
+        location: "학교 정문 도보 1분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
     },
 
     {
-        id: 2,
+        id: 12,
         name: "찌개찌개",
         type: "한식",
         menu: "부대찌개",
         price: 8000,
-        location: "학교 근처 도보 2분",
+        location: "학교 정문 도보 1분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+//====양식====
+    {
+        id: 13,
+        name: "파앤피 파스타",
+        type: "양식",
+        menu: "까르보나라",
+        price: 9800,
+        location: "학교 정문 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+    {
+        id: 14,
+        name: "쓰리 파스타",
+        type: "양식",
+        menu: "베이컨 까르보나라",
+        price: 9800,
+        location: "학교 정문 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+    {
+        id: 15,
+        name: "앤의 식탁",
+        type: "양식",
+        menu: "명란 크림 파스타",
+        price: 14000,
+        location: "학교 정문 도보 2분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
     },
 
