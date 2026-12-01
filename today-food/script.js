@@ -46,29 +46,29 @@ const restaurants = [
         id: 4,
         name: "면식당",
         type: "일식",
-        menu: "라멘",
-        price: 18000,
-        location: "학교 정문 도보 8분",
+        menu: "돈카츠",
+        price: 9500,
+        location: "학교 쪽문 도보 1분",
         image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600"
     },
 
     {
         id: 5,
-        name: "수제버거 가게",
+        name: "백소정",
         type: "양식",
-        menu: "치즈버거 세트",
-        price: 13000,
-        location: "학교 후문 도보 6분",
+        menu: "돈카츠",
+        price: 11500,
+        location: "학교 정문 도보 6분",
         image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
     },
 
     {
         id: 6,
-        name: "파앤피 파스타",
-        type: "양식",
-        menu: "파스타",
-        price: 15000,
-        location: "학교 후문 도보 6분",
+        name: "담결",
+        type: "일식",
+        menu: "왕돈카츠",
+        price: 10900,
+        location: "학교 정문 도보 6분",
         image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
     },
 //====분식====
@@ -84,21 +84,21 @@ const restaurants = [
 
     {
         id: 8,
-        name: "삼겹살 식당",
+        name: "김밥천국",
         type: "한식",
-        menu: "삼겹살 1인분",
-        price: 16000,
+        menu: "김밥",
+        price: 6000,
         location: "학교 근처 도보 5분",
         image: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600"
     },
 
     {
         id: 9,
-        name: "중화 볶음밥",
-        type: "중식",
-        menu: "새우 볶음밥",
-        price: 9500,
-        location: "학교 후문 도보 3분",
+        name: "동대문 엽기떡볶이",
+        type: "분식",
+        menu: "떡볶이",
+        price: 14000,
+        location: "학교 근처 도보 3분",
         image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
     }
 
