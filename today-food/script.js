@@ -16,7 +16,7 @@ const restaurants = [
         type: "중식",
         menu: "짜장면",
         price: 7000,
-        location: "학교 정문 도보 3분",
+        location: "학교 정문 도보 2분",
         image: "https://i.postimg.cc/25p3y2LR/Kakao-Talk-20261201-132728211.jpg"
     },
 
@@ -26,7 +26,7 @@ const restaurants = [
         type: "중식",
         menu: "마라탕",
         price: 9000,
-        location: "학교 후문 도보 5분",
+        location: "학교 정문 도보 2분",
         image: "https://i.postimg.cc/66DQYMzd/image.png"
     },
 
@@ -34,8 +34,8 @@ const restaurants = [
         id: 3,
         name: "보배반점",
         type: "중식",
-        menu: "짜장면",
-        price: 7500,
+        menu: "보배 반점",
+        price: 10000,
         location: "학교 정문 도보 2분",
         image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600"
     },
@@ -48,7 +48,7 @@ const restaurants = [
         type: "일식",
         menu: "돈카츠",
         price: 9500,
-        location: "학교 쪽문 도보 1분",
+        location: "학교 정문 도보 2분",
         image: "https://i.postimg.cc/W3xsY4mR/image.png"
     },
 
@@ -79,7 +79,7 @@ const restaurants = [
         type: "분식",
         menu: "떡볶이",
         price: 6000,
-        location: "학교 근처 도보 2분",
+        location: "학교 정문 도보 1분",
         image: "https://i.postimg.cc/HswT3drx/image.png"
     },
 
@@ -89,7 +89,7 @@ const restaurants = [
         type: "분식",
         menu: "떡볶이",
         price: 6000,
-        location: "학교 근처 도보 5분",
+        location: "학교 정문 도보 3분",
         image: "https://i.postimg.cc/4NggYqWX/image.png"
     },
 
@@ -99,7 +99,7 @@ const restaurants = [
         type: "분식",
         menu: "떡볶이",
         price: 14000,
-        location: "학교 근처 도보 3분",
+        location: "학교 정문 도보 5분",
         image: "https://i.postimg.cc/WzVH4LTt/image.png"
     },
 
@@ -110,7 +110,7 @@ const restaurants = [
         type: "한식",
         menu: "부대찌개",
         price: 7000,
-        location: "학교 근처 도보 2분",
+        location: "학교 정문 도보 2분",
         image: "https://i.postimg.cc/02fLbQ68/image.png"
     },
 
