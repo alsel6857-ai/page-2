@@ -124,11 +124,42 @@ const restaurants = [
     },
 
     {
-        id: 2,
+        id: 12,
         name: "찌개찌개",
         type: "한식",
         menu: "부대찌개",
         price: 8000,
+        location: "학교 근처 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+//====양식====
+    {
+        id: 13,
+        name: "파앤피 파스타",
+        type: "양식",
+        menu: "까르보나라",
+        price: 9800,
+        location: "학교 근처 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+    {
+        id: 14,
+        name: "쓰리 파스타",
+        type: "양식",
+        menu: "베이컨 까르보나라",
+        price: 9800,
+        location: "학교 근처 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+    {
+        id: 15,
+        name: "앤의 식탁",
+        type: "양식",
+        menu: "명란 크림 파스타",
+        price: 14000,
         location: "학교 근처 도보 2분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
     },
