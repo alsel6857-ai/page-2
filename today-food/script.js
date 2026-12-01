@@ -102,7 +102,38 @@ const restaurants = [
         image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
     }
 
-//====
+//====한식====
+    {
+        id: 10,
+        name: "부대 대통령 똑배기",
+        type: "한식",
+        menu: "부대찌개",
+        price: 7000,
+        location: "학교 근처 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+    {
+        id: 11,
+        name: "홍당무",
+        type: "한식",
+        menu: "부대찌개 1인",
+        price: 8000,
+        location: "학교 근처 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+    {
+        id: 2,
+        name: "찌개찌개",
+        type: "한식",
+        menu: "부대찌개",
+        price: 8000,
+        location: "학교 근처 도보 2분",
+        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+    },
+
+
 ];
 
 
