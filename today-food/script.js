@@ -55,7 +55,7 @@ const restaurants = [
     {
         id: 5,
         name: "백소정",
-        type: "양식",
+        type: "일식",
         menu: "돈카츠",
         price: 11500,
         location: "학교 정문 도보 1분",
@@ -86,7 +86,7 @@ const restaurants = [
     {
         id: 8,
         name: "김밥천국",
-        type: "한식",
+        type: "분식",
         menu: "떡볶이",
         price: 6000,
         location: "학교 근처 도보 5분",
