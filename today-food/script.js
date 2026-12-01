@@ -32,10 +32,10 @@ const restaurants = [
 
     {
         id: 3,
-        name: "일식 돈카츠",
-        type: "일식",
-        menu: "등심 돈카츠",
-        price: 11000,
+        name: "보배반점",
+        type: "중식",
+        menu: "짜장면",
+        price: 7500,
         location: "학교 정문 도보 4분",
         image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600"
     },
