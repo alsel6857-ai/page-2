@@ -6,8 +6,6 @@
 // ★ 학교 주변 식당을 추가하거나 수정하는 부분
 // price는 대표 메뉴의 가격을 의미합니다.
 // location: 실제 식당 위치를 확인한 후 수정
-// priceMin: 최소 가격
-// priceMax: 최대 가격
 
 const restaurants = [
 
@@ -24,36 +22,36 @@ const restaurants = [
 
     {
         id: 2,
-        name: "마라탕 전문점",
+        name: "탕화쿵푸 마라탕",
         type: "중식",
         menu: "마라탕",
-        price: 12000,
+        price: 9000,
         location: "학교 후문 도보 5분",
         image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600"
     },
 
-// ====일식====
-
     {
         id: 3,
-        name: "일식 돈카츠",
-        type: "일식",
-        menu: "등심 돈카츠",
-        price: 11000,
+        name: "보배반점",
+        type: "중식",
+        menu: "짜장면",
+        price: 7500,
         location: "학교 정문 도보 4분",
         image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600"
     },
+
+    // ====일식====
     
     {
         id: 4,
         name: "면식당",
         type: "일식",
-        menu: "돈카츠",
-        price: 9500,
-        location: "학교 쪽문 도보 1분",
+        menu: "라멘",
+        price: 18000,
+        location: "학교 정문 도보 8분",
         image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600"
     },
-    //====양식====
+
     {
         id: 5,
         name: "수제버거 가게",
@@ -76,10 +74,10 @@ const restaurants = [
 //====분식====
     {
         id: 7,
-        name: "떡볶이 맛집",
-        type: "기타",
-        menu: "떡볶이 세트",
-        price: 8000,
+        name: "명가 떡볶이",
+        type: "분식",
+        menu: "떡볶이",
+        price: 6000,
         location: "학교 근처 도보 2분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
     },
@@ -104,6 +102,7 @@ const restaurants = [
         image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
     }
 
+//====
 ];
 
 
