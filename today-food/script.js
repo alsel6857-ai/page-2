@@ -56,8 +56,8 @@ const restaurants = [
         id: 5,
         name: "백소정",
         type: "일식",
-        menu: "돈카츠",
-        price: 11500,
+        menu: "마제소바",
+        price: 10900,
         location: "학교 정문 도보 1분",
         image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
     },
@@ -66,8 +66,8 @@ const restaurants = [
         id: 6,
         name: "담결",
         type: "일식",
-        menu: "왕돈카츠",
-        price: 10900,
+        menu: "매콤항정살",
+        price: 11900,
         location: "학교 정문 도보 1분",
         image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
     },
@@ -87,8 +87,8 @@ const restaurants = [
         id: 8,
         name: "김밥천국",
         type: "분식",
-        menu: "떡볶이",
-        price: 6000,
+        menu: "원조 김밥",
+        price: 3500,
         location: "학교 정문 도보 3분",
         image: "https://i.postimg.cc/4NggYqWX/image.png"
     },
@@ -118,7 +118,7 @@ const restaurants = [
         id: 11,
         name: "홍당무",
         type: "한식",
-        menu: "부대찌개 1인",
+        menu: "바지락 칼국수",
         price: 8000,
         location: "학교 정문 도보 1분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
@@ -128,7 +128,7 @@ const restaurants = [
         id: 12,
         name: "찌개찌개",
         type: "한식",
-        menu: "부대찌개",
+        menu: "된장찌개",
         price: 8000,
         location: "학교 정문 도보 1분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
@@ -149,7 +149,7 @@ const restaurants = [
         id: 14,
         name: "쓰리 파스타",
         type: "양식",
-        menu: "베이컨 까르보나라",
+        menu: "K투움바 파스타",
         price: 9800,
         location: "학교 정문 도보 2분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
@@ -159,7 +159,7 @@ const restaurants = [
         id: 15,
         name: "앤의 식탁",
         type: "양식",
-        menu: "명란 크림 파스타",
+        menu: "알리고 파스타",
         price: 14000,
         location: "학교 정문 도보 2분",
         image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
