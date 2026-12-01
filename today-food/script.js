@@ -17,7 +17,7 @@ const restaurants = [
         menu: "짜장면",
         price: 7000,
         location: "학교 정문 도보 3분",
-        image: "https://postimg.cc/18HyY0KJ"
+        image: "https://i.postimg.cc/25p3y2LR/Kakao-Talk-20261201-132728211.jpg"
     },
 
     {
@@ -27,7 +27,7 @@ const restaurants = [
         menu: "마라탕",
         price: 9000,
         location: "학교 후문 도보 5분",
-        image: "https://postimg.cc/s14y29kX"
+        image: "https://i.postimg.cc/66DQYMzd/image.png"
     },
 
     {
@@ -49,7 +49,7 @@ const restaurants = [
         menu: "돈카츠",
         price: 9500,
         location: "학교 쪽문 도보 1분",
-        image: "https://postimg.cc/YGfchMy8"
+        image: "https://i.postimg.cc/W3xsY4mR/image.png"
     },
 
     {
@@ -80,7 +80,7 @@ const restaurants = [
         menu: "떡볶이",
         price: 6000,
         location: "학교 근처 도보 2분",
-        image: "https://postimg.cc/zVfmGmSZ"
+        image: "https://i.postimg.cc/HswT3drx/image.png"
     },
 
     {
@@ -90,7 +90,7 @@ const restaurants = [
         menu: "떡볶이",
         price: 6000,
         location: "학교 근처 도보 5분",
-        image: "https://postimg.cc/V5DTTGyh"
+        image: "https://i.postimg.cc/4NggYqWX/image.png"
     },
 
     {
@@ -111,7 +111,7 @@ const restaurants = [
         menu: "부대찌개",
         price: 7000,
         location: "학교 근처 도보 2분",
-        image: "https://postimg.cc/RNWPYvQ8"
+        image: "https://i.postimg.cc/02fLbQ68/image.png"
     },
 
     {
