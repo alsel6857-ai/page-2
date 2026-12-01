@@ -37,7 +37,7 @@ const restaurants = [
         menu: "보배 짬뽕",
         price: 10000,
         location: "학교 정문 도보 2분",
-        image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600"
+        image: "https://i.postimg.cc/1t0LwcRh/image.png"
     },
 
     // ====일식====
@@ -59,17 +59,17 @@ const restaurants = [
         menu: "마제소바",
         price: 10900,
         location: "학교 정문 도보 1분",
-        image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+        image: "https://i.postimg.cc/mrfXjz5F/image.png"
     },
 
     {
         id: 6,
         name: "담결",
         type: "일식",
-        menu: "매콤항정살",
+        menu: "매콤항정살덮밥",
         price: 11900,
         location: "학교 정문 도보 1분",
-        image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
+        image: "https://i.postimg.cc/T3mQK236/image.png"
     },
 
 //====분식====
@@ -121,7 +121,7 @@ const restaurants = [
         menu: "바지락 칼국수",
         price: 8000,
         location: "학교 정문 도보 1분",
-        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+        image: "https://i.postimg.cc/mgxyWxNQ/image.png"
     },
 
     {
@@ -131,7 +131,7 @@ const restaurants = [
         menu: "된장찌개",
         price: 8000,
         location: "학교 정문 도보 1분",
-        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+        image: "https://i.postimg.cc/wMyLnF1V/image.png"
     },
 
 //====양식====
@@ -142,7 +142,7 @@ const restaurants = [
         menu: "까르보나라",
         price: 9800,
         location: "학교 정문 도보 2분",
-        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+        image: "https://i.postimg.cc/W3KJmr5X/image.png"
     },
 
     {
@@ -152,7 +152,7 @@ const restaurants = [
         menu: "K투움바 파스타",
         price: 9800,
         location: "학교 정문 도보 2분",
-        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+        image: "https://i.postimg.cc/P5kRHVmQ/image.png"
     },
 
     {
@@ -162,7 +162,7 @@ const restaurants = [
         menu: "알리고 파스타",
         price: 14000,
         location: "학교 정문 도보 2분",
-        image: "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=600"
+        image: "https://i.postimg.cc/Dy1xxQtq/image.png"
     },
 
 
