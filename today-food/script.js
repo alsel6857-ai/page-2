@@ -22,10 +22,10 @@ const restaurants = [
 
     {
         id: 2,
-        name: "마라탕 전문점",
+        name: "탕화쿵푸 마라탕",
         type: "중식",
         menu: "마라탕",
-        price: 12000,
+        price: 9000,
         location: "학교 후문 도보 5분",
         image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600"
     },
